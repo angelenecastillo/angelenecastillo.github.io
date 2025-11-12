@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keith Castillo | My GitHub Page</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #09203f, #1a4a7b, #2e86c1);
+      color: #e6f2ff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Floating animation */
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+      color: #b3e5fc;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    header p {
+      color: #cfd8dc;
+      font-weight: 300;
+      font-size: 1.1rem;
+      margin-top: 10px;
+    }
+
+    /* Glassmorphism card */
+    .activity-card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(14px);
+      border-radius: 20px;
+      padding: 30px;
+      transition: all 0.4s ease;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      animation: float 5s ease-in-out infinite;
+    }
+
+    .activity-card:hover {
+      transform: translateY(-12px) scale(1.03);
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .activity-card h3 {
+      color: #e1f5fe;
+      font-size: 1.4rem;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .activity-card p {
+      color: #dbe8f0;
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .btn-glass {
+      border: 1px solid #90caf9;
+      color: #90caf9;
+      border-radius: 8px;
+      padding: 8px 18px;
+      transition: 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-glass:hover {
+      background-color: #90caf9;
+      color: #0a2540;
+    }
+
+    footer {
+      text-align: center;
+      color: #b0bec5;
+      font-size: 0.85rem;
+      padding: 40px 0 20px;
+      margin-top: 40px;
+    }
+
+    /* Floating glow accents */
+    .glow {
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(144,202,249,0.2), transparent 70%);
+      animation: float 6s ease-in-out infinite;
+      filter: blur(40px);
+      z-index: 0;
+    }
+
+    .glow-1 { top: 10%; left: 10%; }
+    .glow-2 { bottom: 10%; right: 15%; animation-delay: 2s; }
+  </style>
+</head>
+
+<body>
+  <!-- Floating glows -->
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+
+  <header>
+    <h1>Welcome to My GitHub Page</h1>
+    <p>Hi, I’m <strong>Keith Castillo</strong> 👋<br>Check out my web development activities below!</p>
+  </header>
+
+  <div class="container position-relative" style="z-index: 1;">
+    <div class="row justify-content-center g-4">
+
+      <div class="col-md-5">
+        <div class="activity-card text-center">
+          <h3>Activity 4</h3>
+          <p>Samsung Washing Machine webpage built using HTML and CSS, featuring structured layouts and styling fundamentals.</p>
+          <a href="https://angelenecastillo.github.io/samsung-washing-machine/" target="_blank" class="btn-glass">View Activity</a>
+        </div>
+      </div>
+
+      <div class="col-md-5">
+        <div class="activity-card text-center">
+          <h3>Activity 5</h3>
+          <p>Boracay Paradise — a modern tropical-themed webpage that captures the island’s serene beauty with creative design.</p>
+          <a href="https://angelenecastillo.github.io/boracay-paradise/" target="_blank" class="btn-glass">View Activity</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Keith Castillo | Designed with 💙 using Bootstrap & Glassmorphism
+  </footer>
+
+  <!-- Bootstrap JS (for responsiveness and animations) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
