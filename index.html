@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -19,6 +18,7 @@
       color: #e6f2ff;
       min-height: 100vh;
       overflow-x: hidden;
+      margin: 0;
     }
 
     /* Floating animation */
@@ -29,7 +29,9 @@
 
     header {
       text-align: center;
-      padding: 60px 20px 40px;
+      padding: 70px 20px 50px;
+      z-index: 2;
+      position: relative;
     }
 
     header h1 {
@@ -51,7 +53,7 @@
       background: rgba(255, 255, 255, 0.15);
       backdrop-filter: blur(14px);
       border-radius: 20px;
-      padding: 30px;
+      padding: 35px 25px;
       transition: all 0.4s ease;
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
       border: 1px solid rgba(255, 255, 255, 0.2);
@@ -61,57 +63,63 @@
     .activity-card:hover {
       transform: translateY(-12px) scale(1.03);
       background: rgba(255, 255, 255, 0.25);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
     }
 
     .activity-card h3 {
       color: #e1f5fe;
-      font-size: 1.4rem;
-      font-weight: 500;
-      margin-bottom: 12px;
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 15px;
     }
 
     .activity-card p {
       color: #dbe8f0;
-      font-size: 0.95rem;
-      margin-bottom: 18px;
+      font-size: 1rem;
+      margin-bottom: 20px;
     }
 
     .btn-glass {
       border: 1px solid #90caf9;
       color: #90caf9;
-      border-radius: 8px;
-      padding: 8px 18px;
+      border-radius: 10px;
+      padding: 10px 20px;
       transition: 0.3s ease;
       text-decoration: none;
       display: inline-block;
+      font-weight: 500;
     }
 
     .btn-glass:hover {
       background-color: #90caf9;
       color: #0a2540;
+      transform: translateY(-3px);
+      box-shadow: 0 0 12px rgba(144, 202, 249, 0.6);
     }
 
     footer {
       text-align: center;
       color: #b0bec5;
-      font-size: 0.85rem;
-      padding: 40px 0 20px;
-      margin-top: 40px;
+      font-size: 0.9rem;
+      padding: 50px 0 25px;
+      margin-top: 60px;
+      z-index: 2;
+      position: relative;
     }
 
     /* Floating glow accents */
     .glow {
       position: absolute;
-      width: 200px;
-      height: 200px;
+      width: 250px;
+      height: 250px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(144,202,249,0.2), transparent 70%);
+      background: radial-gradient(circle, rgba(144,202,249,0.25), transparent 70%);
       animation: float 6s ease-in-out infinite;
-      filter: blur(40px);
+      filter: blur(45px);
       z-index: 0;
     }
 
-    .glow-1 { top: 10%; left: 10%; }
+    .glow-1 { top: 15%; left: 10%; }
     .glow-2 { bottom: 10%; right: 15%; animation-delay: 2s; }
   </style>
 </head>
@@ -129,18 +137,20 @@
   <div class="container position-relative" style="z-index: 1;">
     <div class="row justify-content-center g-4">
 
+      <!-- Activity 4 -->
       <div class="col-md-5">
         <div class="activity-card text-center">
-          <h3>Activity 4</h3>
-          <p>Samsung Washing Machine webpage built using HTML and CSS, featuring structured layouts and styling fundamentals.</p>
+          <h3>Activity 4: Samsung Washing Machine</h3>
+          <p>A product webpage built using HTML and CSS — focused on structured layouts and clean styling.</p>
           <a href="https://angelenecastillo.github.io/samsung-washing-machine/" target="_blank" class="btn-glass">View Activity</a>
         </div>
       </div>
 
+      <!-- Activity 5 -->
       <div class="col-md-5">
         <div class="activity-card text-center">
-          <h3>Activity 5</h3>
-          <p>Boracay Paradise — a modern tropical-themed webpage that captures the island’s serene beauty with creative design.</p>
+          <h3>Activity 5: Boracay Paradise</h3>
+          <p>A tropical-themed webpage capturing Boracay’s serene beauty through creative design and visuals.</p>
           <a href="https://angelenecastillo.github.io/boracay-paradise/" target="_blank" class="btn-glass">View Activity</a>
         </div>
       </div>
@@ -152,7 +162,7 @@
     © 2025 Keith Castillo | Designed with 💙 using Bootstrap & Glassmorphism
   </footer>
 
-  <!-- Bootstrap JS (for responsiveness and animations) -->
+  <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
